@@ -2,8 +2,8 @@
   "schema_version": 1,
   "scholar_user": "9w5nDxUAAAAJ",
   "source_url": "https://scholar.google.com/citations?user=9w5nDxUAAAAJ&hl=en&pagesize=100",
-  "updated_at": "2026-12-10T22:19:11Z",
-  "total_citations": 114,
+  "updated_at": "2026-12-11T22:14:08Z",
+  "total_citations": 115,
   "papers": {
     "nestedkv": {
       "scholar_id": "9w5nDxUAAAAJ:W7OEmFMy1HYC",
@@ -15,7 +15,7 @@
     },
     "physicsarena": {
       "scholar_id": "9w5nDxUAAAAJ:2osOgNQ5qMEC",
-      "citations": 9
+      "citations": 10
     },
     "bert-text-classification": {
       "scholar_id": "9w5nDxUAAAAJ:UeHWp8X0CEIC",

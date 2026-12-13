@@ -2,12 +2,12 @@
   "schema_version": 1,
   "scholar_user": "9w5nDxUAAAAJ",
   "source_url": "https://scholar.google.com/citations?user=9w5nDxUAAAAJ&hl=en&pagesize=100",
-  "updated_at": "2026-12-11T22:14:08Z",
-  "total_citations": 115,
+  "updated_at": "2026-12-13T22:15:33Z",
+  "total_citations": 119,
   "papers": {
     "nestedkv": {
       "scholar_id": "9w5nDxUAAAAJ:W7OEmFMy1HYC",
-      "citations": 2
+      "citations": 3
     },
     "thinking-economically": {
       "scholar_id": "9w5nDxUAAAAJ:YsMSGLbcyi4C",
@@ -19,11 +19,11 @@
     },
     "bert-text-classification": {
       "scholar_id": "9w5nDxUAAAAJ:UeHWp8X0CEIC",
-      "citations": 33
+      "citations": 34
     },
     "mcan": {
       "scholar_id": "9w5nDxUAAAAJ:d1gkVwhDpl0C",
-      "citations": 18
+      "citations": 19
     },
     "mt-bicn": {
       "scholar_id": "9w5nDxUAAAAJ:u5HHmVD_uO8C",
@@ -51,7 +51,7 @@
     },
     "moss-chatv": {
       "scholar_id": "9w5nDxUAAAAJ:IjCSPb-OGe4C",
-      "citations": 14
+      "citations": 15
     },
     "instruction-neurons": {
       "scholar_id": "9w5nDxUAAAAJ:zYLM7Y9cAGgC",
